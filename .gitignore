@@ -1,0 +1,17 @@
+.venv/
+.conda/
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*.csv
+data/processed/*.json
+outputs/checkpoints/*.pt
+outputs/*.json
+outputs/*.csv
+outputs/plots/*.png
+reports/figures/*.png
+reports/*.docx
